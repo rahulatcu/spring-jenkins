@@ -16,7 +16,6 @@ class SpringJenkinsApplicationTests {
 	@Test
 	void contextLoads() {
 		logger.info("Testing if the application context loads successfully.");
-		logger.info("Testing if the application context loads successfully Second log statement.");
 		assertEquals(1, 1, "Context should load successfully.");
 
 	}
